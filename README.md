@@ -44,8 +44,8 @@ Using the HoughLinesP(),detect line co-ordinates for every points in the images.
 ## Program 
 ##  Developed By
 
-* **Name:** MIDHUN S
-* **Register No:** 212224230158
+* **Name:** PRIYAN V
+* **Register No:** 212224230211
 
   
 ### Input image and grayscale image
@@ -58,7 +58,7 @@ plt.imshow(cv2.cvtColor(image, cv2.COLOR_BGR2RGB))
 plt.title('Input Image')
 plt.axis('off')
 ```
-<img width="617" height="396" alt="image" src="https://github.com/user-attachments/assets/df2dcd4b-930d-419c-a5d8-7b9b9b414f7a" />
+<img width="534" height="326" alt="Screenshot 2026-12-09 at 8 55 22 AM" src="https://github.com/user-attachments/assets/6191e275-3bcf-46aa-9433-f30989e0e298" />
 
 
 
@@ -68,7 +68,8 @@ plt.imshow(gray_image, cmap='gray')
 plt.title('Grayscale Image')
 plt.axis('off')
 ```
-<img width="617" height="391" alt="image" src="https://github.com/user-attachments/assets/cd48b1ec-3821-4a46-8a59-e12bc4039b2f" />
+<img width="547" height="323" alt="Screenshot 2026-12-09 at 9 00 02 AM" src="https://github.com/user-attachments/assets/b96571c2-af3f-481e-ae4d-4c13cd3d53fa" />
+
 
 
 ### Canny Edge detector output
@@ -78,7 +79,9 @@ plt.imshow(edges, cmap='gray')
 plt.title("Canny Edge Detector")
 plt.axis('off')
 ```
-<img width="617" height="406" alt="image" src="https://github.com/user-attachments/assets/43c0aa85-3eca-4302-a785-92b3c8e439de" />
+<img width="563" height="313" alt="Screenshot 2026-12-09 at 9 00 40 AM" src="https://github.com/user-attachments/assets/94b6f2a3-d9ba-4b2c-a2b5-bec698ff2413" />
+
+
 
 
 
@@ -98,7 +101,8 @@ plt.axis('off')
 
 ```
 
-<img width="625" height="403" alt="image" src="https://github.com/user-attachments/assets/e27721aa-86a5-4478-9262-3e9868644d3c" />
+<img width="531" height="316" alt="Screenshot 2026-12-09 at 9 01 08 AM" src="https://github.com/user-attachments/assets/fdbb7905-3081-40dc-ad3b-7b728da25ab4" />
+
 
 ---
 
